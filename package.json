@@ -1,0 +1,15 @@
+{
+  "name": "telegram-agent-kit",
+  "version": "1.0.0",
+  "description": "Shared Telegram bot server kit for AI dev agents. One server, many agents.",
+  "main": "index.js",
+  "files": [
+    "config.js",
+    "telegram-client.js",
+    "mission-manager.js",
+    "claude-worker.js",
+    "ai-backends.js",
+    "message-store.js",
+    "index.js"
+  ]
+}
